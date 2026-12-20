@@ -1,0 +1,8 @@
+﻿[package]
+name = "repomind"
+version = "0.1.0"
+edition = "2021"
+description = "Fast local repo file counter"
+license = "MIT"
+
+[dependencies]
